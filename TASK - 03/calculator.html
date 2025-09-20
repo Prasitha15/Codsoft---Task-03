@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Basic Calculator</title>
+  <link rel="stylesheet" href="calculator.css"/>
+  <script src="calculator.js" defer></script>
+</head>
+<body>
+  <div class="calculator">
+    <input id="display" class="display" type="text" readonly />
+
+    <div class="keys">
+      <button id="clear" class="key key-fn">C</button>
+      <button id="del" class="key key-fn">DEL</button>
+      <button data-value="%" class="key key-fn">%</button>
+      <button data-value="/" class="key key-op">÷</button>
+
+      <button data-value="7" class="key">7</button>
+      <button data-value="8" class="key">8</button>
+      <button data-value="9" class="key">9</button>
+      <button data-value="*" class="key key-op">×</button>
+
+      <button data-value="4" class="key">4</button>
+      <button data-value="5" class="key">5</button>
+      <button data-value="6" class="key">6</button>
+      <button data-value="-" class="key key-op">−</button>
+
+      <button data-value="1" class="key">1</button>
+      <button data-value="2" class="key">2</button>
+      <button data-value="3" class="key">3</button>
+      <button data-value="+" class="key key-op">+</button>
+
+      <button data-value="0" class="key key-zero">0</button>
+      <button data-value="." class="key">.</button>
+      <button id="equals" class="key key-eq">=</button>
+    </div>
+  </div>
+</body>
+</html>
